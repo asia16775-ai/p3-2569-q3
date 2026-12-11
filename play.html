@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&family=Nunito:wght@800&family=Sarabun:wght@400;700&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/quest.css">
+</head>
+<body class="play">
+<header class="top">
+  <a class="iconbtn" href="index.html">🗺️ แผนที่</a>
+  <span id="lvname"></span>
+  <ul class="phases"></ul>
+  <button class="iconbtn" id="mute" aria-label="เปิด/ปิดเสียง">🔊</button>
+</header>
+<main id="stage"></main>
+<script src="assets/quest.js"></script>
+<script src="course.js"></script>
+<script src="assets/play.js"></script>
+<script>Quest.play();</script>
+</body>
+</html>

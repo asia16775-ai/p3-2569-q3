@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&family=Nunito:wght@800&family=Sarabun:wght@400;700&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/quest.css">
+</head>
+<body class="home">
+<header class="top">
+  <h1 id="title">Quest</h1>
+  <span class="pill">⭐ <span id="stars">0</span></span>
+  <span class="pill">🪙 <span id="coins">0</span></span>
+  <button class="iconbtn" id="albumBtn">📒 สติกเกอร์</button>
+  <button class="iconbtn" id="reportBtn">📮 ส่งผลให้พี่</button>
+  <button class="iconbtn" id="mute" aria-label="เปิด/ปิดเสียง">🔊</button>
+</header>
+<main>
+  <div class="mapwrap">
+    <div id="map"></div>
+  </div>
+  <div class="buddybox"><div id="buddy"></div><div class="bubble" id="bubble"></div></div>
+  <p class="legend">แตะที่เกาะเพื่อเลือกด่าน · ผ่านด่านได้ดาวและสติกเกอร์ · ดาวครบแล้วโมจิจะโตขึ้น!</p>
+</main>
+<!-- โหลดตามลำดับ: ตัวเกม → รายการเกาะของเทอมนี้ → หน้าแผนที่ -->
+<script src="assets/quest.js"></script>
+<script src="course.js"></script>
+<script src="assets/map.js"></script>
+<script>Quest.home();</script>
+</body>
+</html>
