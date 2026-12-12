@@ -120,7 +120,7 @@
   /* ---------- DOM ---------- */
   const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const norm = (s) => String(s).toLowerCase().replace(/[\s,]/g, '').trim();
+  const norm = (s) => String(s).toLowerCase().replace(/[\s,'’"“”]/g, '').replace(/[.!?]+$/, '').trim(); // ไม่สนช่องว่าง คอมมา อะพอสทรอฟี และจุดท้ายประโยค
   Q.el = el;
 
   Q.toast = (msg) => {

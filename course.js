@@ -11,7 +11,7 @@ Quest.setCourse({
       levels: ['sci-rubbish'] },
     { id: 'chinese', name: '中文 Island', nameTh: 'เกาะภาษาจีน: วันและเวลา', icon: '🏮', color: '#F2665E', x: 760, y: 450, r: 110,
       levels: ['zh-days'] },
-    { id: 'english', name: 'English Island', nameTh: 'เกาะภาษาอังกฤษ', icon: '🔤', color: '#8C7BF0', x: 430, y: 470, r: 95,
-      levels: [] },
+    { id: 'english', name: 'English Island', nameTh: 'เกาะภาษาอังกฤษ: อาการป่วย เทศกาล การอ่าน', icon: '🔤', color: '#8C7BF0', x: 430, y: 470, r: 100,
+      levels: ['eng-sick', 'eng-body', 'eng-festivals', 'eng-reading'] },
   ],
 });
