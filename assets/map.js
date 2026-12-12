@@ -46,7 +46,7 @@
     document.getElementById('map').innerHTML = `<svg viewBox="0 0 1000 640" class="mapsvg">${g}</svg>`;
     document.querySelectorAll('.isl').forEach((n) => {
       const open = () => openIsland(n.dataset.id);
-      n.onclick = open; n.onkeydown = (e) => (e.key === 'Enter' || e.key === ' ') && open();
+      n.onclick = open; n.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
     });
   }
 
@@ -68,7 +68,7 @@
       <div class="path">${nodes}</div></div></div>`);
     document.body.appendChild(sheet);
     const close = () => sheet.remove();
-    sheet.onclick = (e) => e.target === sheet && close();
+    sheet.onclick = (e) => { if (e.target === sheet) close(); }; // ห้ามคืนค่า false: จะไปบล็อกลิงก์ในด่าน
     sheet.querySelector('.x').onclick = close;
   }
 
@@ -94,7 +94,7 @@
     const m = el(`<div class="sheet-bg"><div class="sheet"><button class="x">✕</button><h2><span>📒</span>สมุดสติกเกอร์</h2>
       <p class="sub">ได้แล้ว ${s.stickers.length} / ${all.length} — ผ่านด่านใหม่เพื่อเก็บให้ครบ!</p><div class="album">${cards}</div></div></div>`);
     document.body.appendChild(m);
-    m.onclick = (e) => (e.target === m || e.target.classList.contains('x')) && m.remove();
+    m.onclick = (e) => { if (e.target === m || e.target.classList.contains('x')) m.remove(); };
   }
 
   function report() {
@@ -109,7 +109,7 @@
       <p class="sub">กดคัดลอก แล้วไปวางในแชทส่งให้พี่นะ</p><pre class="report"></pre><button class="btn copy">📋 คัดลอก</button></div></div>`);
     m.querySelector('pre').textContent = txt;
     document.body.appendChild(m);
-    m.onclick = (e) => (e.target === m || e.target.classList.contains('x')) && m.remove();
+    m.onclick = (e) => { if (e.target === m || e.target.classList.contains('x')) m.remove(); };
     m.querySelector('.copy').onclick = () => navigator.clipboard.writeText(txt).then(() => Q.toast('คัดลอกแล้ว!'), () => Q.toast('คัดลอกไม่ได้ ลองกดค้างที่ข้อความแทน'));
   }
 
