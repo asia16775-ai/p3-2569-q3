@@ -56,7 +56,8 @@
             <div class="card" style="--c:#DDF5E3"><div class="em">🎄</div><b>Christmas tree</b>ต้นคริสต์มาส · ใต้ต้นไม้วาง <b>presents</b> 🎁</div>
             <div class="card" style="--c:#FFE7B8"><div class="em">🦌</div><b>reindeer · sleigh</b>กวางลากเลื่อนของซานตา</div>
           </div>
-          <p>🎶 <i>Twinkle, Twinkle Christmas star, way up high is where you are, shining there for all to see, on the tip, top of our tree…</i></p>
+          <img class="sheetimg" src="${IMG('eng-xmas-poem')}" alt="กลอน Christmas star จากชีทครู">
+          <p>🎶 <i>Twinkle, Twinkle Christmas star,<br>way up high is where you are,<br>shining there for all to see,<br>on the tip, top of our tree.<br>Twinkle, twinkle star so bright,<br>shine up there till morning light.</i><br><small>ดาวคริสต์มาสระยิบระยับ อยู่สูงบนยอดต้นไม้ให้ทุกคนเห็น ส่องสว่างจนถึงเช้า</small></p>
           <div class="note">บทกลอนที่พูดถึง <b>Christmas star บนยอดต้นไม้</b> = กำลังพูดถึง <b>Christmas</b></div>` },
 
       { prompt: 'We put gifts under the ___.', choices: ['Christmas tree', 'krathong', 'pumpkin', 'river'], answer: 0, explain: 'ของขวัญวางใต้ <b>Christmas tree</b>' },

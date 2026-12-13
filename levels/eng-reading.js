@@ -26,6 +26,31 @@
           </div>
           <div class="note">💡 ต้องเทียบกับเรื่องทีละคำ แค่ฟังดูถูกยังไม่พอ เช่น <b>lake</b> กับ <b>forest</b> คนละที่กัน</div>` },
 
+      { type: 'slide', title: 'อ่านเรื่อง: Picnic in the forest 🧺', lang: 'en',
+        say: 'Jim and Andy enjoy having a picnic in the forest. They are sitting on a log next to the river. Jim prepares sandwiches and fruits such as bananas and berries. Andy has got some juice and potato chips. Jim likes taking photos. Andy likes collecting colorful leaves. They are happy because they share their berries with little birds. They love animals and enjoy playing together.',
+        html: `<img class="sheetimg" src="${IMG('eng-picnic')}" alt="เรื่อง picnic จากชีทครู">
+          <p><b>Jim and Andy</b> enjoy having a picnic <b>in the forest</b>.<br><small>จิมกับแอนดี้ชอบไปปิกนิกในป่า</small></p>
+          <p>They are sitting <b>on a log next to the river</b>.<br><small>นั่งบนท่อนไม้ริมแม่น้ำ</small></p>
+          <p>Jim prepares <b>sandwiches and fruits</b> (bananas, berries). Andy has got <b>juice and potato chips</b>.<br><small>จิมเตรียมแซนด์วิชกับผลไม้ แอนดี้มีน้ำผลไม้กับมันฝรั่งทอด</small></p>
+          <p>Jim likes <b>taking photos</b>. Andy likes <b>collecting colorful leaves</b>.<br><small>จิมชอบถ่ายรูป แอนดี้ชอบเก็บใบไม้หลายสี</small></p>
+          <p>They share their berries with <b>little birds</b>. They love animals.<br><small>แบ่งเบอร์รีให้นกตัวเล็ก ๆ พวกเขารักสัตว์</small></p>` },
+
+      { type: 'slide', title: 'อ่านเรื่อง: Stella and Suzy 🏞️', lang: 'en',
+        say: 'Today, Stella and Suzy are going to a countryside. They enjoy having a picnic at the lake. They are sitting on a blanket and have a sandwich for breakfast. Stella likes taking photos of flowers. Suzy likes catching fish. They are happy. They give bread to the ducks. Oh no! It isn’t bread for the ducks. It is bread for our lunch!',
+        html: `<img class="sheetimg" src="${IMG('eng-countryside')}" alt="เรื่อง countryside จากชีทครู">
+          <p>Stella and Suzy go to a <b>countryside</b> and have a picnic <b>at the lake</b>.<br><small>สเตลล่ากับซูซี่ไปชนบท ปิกนิกที่ทะเลสาบ</small></p>
+          <p>They sit <b>on a blanket</b> and have <b>a sandwich for breakfast</b>.<br><small>นั่งบนผ้าปู กินแซนด์วิชเป็นอาหารเช้า</small></p>
+          <p>Stella likes <b>taking photos of flowers</b>. Suzy likes <b>catching fish</b>.<br><small>สเตลล่าชอบถ่ายรูปดอกไม้ ซูซี่ชอบตกปลา</small></p>
+          <p>They give bread to <b>the ducks</b>. Oh no! It isn’t bread for the ducks. It is bread for <b>our lunch</b>!<br><small>ให้ขนมปังเป็ด แต่โอ๊ะ! นั่นเป็นขนมปังมื้อกลางวันของพวกเขา</small></p>` },
+
+      { type: 'slide', title: 'กลอน: My Countryside 🌾', lang: 'en',
+        say: 'My Countryside. Green fields, blue skies, birds and butterflies. Cows and sheep say Moo! Flowers smile at you. Sunshine bright and air so sweet, countryside is nice to meet!',
+        html: `<img class="sheetimg" src="${IMG('eng-country-poem')}" alt="กลอน My Countryside จากชีทครู">
+          <p>🌾 <b>Green</b> fields, <b>blue</b> skies, birds and butterflies.<br><small>ทุ่งเขียว ท้องฟ้าสีฟ้า นกและผีเสื้อ</small></p>
+          <p>Cows and sheep say “Moo!” Flowers smile at you.<br><small>วัวกับแกะร้องมอ ดอกไม้ยิ้มให้เธอ</small></p>
+          <p>Sunshine bright and air so <b>sweet</b>, countryside is nice to <b>meet</b>!<br><small>แดดสดใส อากาศหอมหวาน ชนบทน่าไปเจอ</small></p>
+          <div class="note">🔊 เสียงเดียวกัน: <b>green – sheep</b> (ee) · <b>sweet – meet</b> (ee) ← ข้อสอบถามเรื่องนี้</div>` },
+
       { prompt: `<i>Tom and Mia go to the zoo. They see a big elephant and two small monkeys. Mia likes taking photos of animals. Tom gives bananas to the monkeys.</i><br><br>Who likes taking photos?`,
         choices: ['Mia', 'Tom', 'The monkeys', 'The elephant'], answer: 0, hint: 'หาคำว่า photos', explain: 'Mia likes taking photos' },
       { prompt: `<i>Tom and Mia go to the zoo. They see a big elephant and two small monkeys. Mia likes taking photos of animals. Tom gives bananas to the monkeys.</i><br><br>Which sentence is <u>Not-True</u>?`,

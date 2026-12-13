@@ -12,3 +12,5 @@
 | 12/12/2569 | eng-reading | 12122569/ Review Worksheet B1–4, B10 · Revision หน้า 1 ข้อ 1, 2, 7, 10 · Quarter 3 Review A4, A9 | บอส 11 ข้อ ⚠️ Revision ข้อ 2 บทอ่านกับตัวเลือกไม่ตรงเป๊ะ เลือก "bread for breakfast" ควรถามครู · ข้อ 10 (Review Worksheet) ถุงเขียน POTATO CHIPS → เฉลย b |
 
 ข้อสังเกตจากชุด English: ครอปรูปไม่เอาหัวกระดาษที่มีชื่อโรงเรียน · ตัวเกมตัดจุดท้ายประโยคและอะพอสทรอฟีตอนตรวจคำตอบเติมคำแล้ว
+
+13/12/2569 เติมเนื้อหาให้ครบตามเอกสาร: zh-days ใส่เดือนครบ 12 เดือนและบทสนทนาวัน/วันที่/เดือนครบทุกประโยค + ตัวอย่าง 一月一号星期一 · eng-reading เพิ่มสไลด์บทอ่าน Picnic, Stella and Suzy, กลอน My Countryside (พร้อมรูปชีทจริง+คำแปล) · eng-festivals ใส่กลอน Christmas star เต็มบท · แก้เฉลย math-measure ข้อ 9 = 2,400 ml

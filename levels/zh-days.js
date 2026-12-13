@@ -26,15 +26,20 @@
 
       { prompt: `<span lang="zh">${Z('星期三', 'xīngqīsān')}</span> คือวันอะไร?`, say: '星期三', lang: 'zh', choices: ['วันพุธ', 'วันอังคาร', 'วันพฤหัสบดี', 'วันเสาร์'], answer: 0, hint: '三 = 3 · นับจากจันทร์เป็นวันที่ 1' },
 
-      { type: 'slide', title: '月 = เดือน', lang: 'zh', say: '一月，二月，三月，十二月',
+      { type: 'slide', title: '月 = เดือน (1–6)', lang: 'zh', say: '月，一月，二月，三月，四月，五月，六月',
         html: `<p>เลข + <b lang="zh">${Z('月', 'yuè')}</b> = เดือนที่เท่านั้น · ง่ายมาก!</p>
-          <div class="cards"><div class="card" lang="zh"><b>一月</b>มกราคม (1)</div><div class="card" lang="zh"><b>五月</b>พฤษภาคม (5)</div><div class="card" lang="zh"><b>八月</b>สิงหาคม (8)</div><div class="card" lang="zh"><b>十二月</b>ธันวาคม (12)</div></div>
+          <table class="vocab">${row('月', 'yuè', 'เดือน')}${row('一月', 'yī yuè', 'เดือนมกราคม')}${row('二月', 'èr yuè', 'เดือนกุมภาพันธ์')}${row('三月', 'sān yuè', 'เดือนมีนาคม')}${row('四月', 'sì yuè', 'เดือนเมษายน')}${row('五月', 'wǔ yuè', 'เดือนพฤษภาคม')}${row('六月', 'liù yuè', 'เดือนมิถุนายน')}</table>` },
+
+      { type: 'slide', title: '月 = เดือน (7–12)', lang: 'zh', say: '七月，八月，九月，十月，十一月，十二月',
+        html: `<table class="vocab">${row('七月', 'qī yuè', 'เดือนกรกฎาคม')}${row('八月', 'bā yuè', 'เดือนสิงหาคม')}${row('九月', 'jiǔ yuè', 'เดือนกันยายน')}${row('十月', 'shí yuè', 'เดือนตุลาคม')}${row('十一月', 'shí yī yuè', 'เดือนพฤศจิกายน')}${row('十二月', 'shí èr yuè', 'เดือนธันวาคม')}</table>
           <p><b lang="zh">${Z('号', 'hào')}</b> = วันที่ &nbsp; เช่น <span lang="zh">六号</span> = วันที่ 6</p>` },
 
-      { type: 'slide', title: 'เรียงวันที่แบบจีน 🧩', lang: 'zh', say: '八月十五号星期三',
+      { prompt: `<span lang="zh">${Z('九月', 'jiǔ yuè')}</span> คือเดือนอะไร?`, say: '九月', lang: 'zh', choices: ['กันยายน', 'สิงหาคม', 'ตุลาคม', 'กรกฎาคม'], answer: 0, hint: '九 = 9' },
+
+      { type: 'slide', title: 'เรียงวันที่แบบจีน 🧩', lang: 'zh', say: '一月一号星期一。八月十五号星期三',
         html: `<div class="big-eq" lang="zh">月 → 号 → 星期</div>
           <p>ภาษาจีนเรียงจาก <b>ใหญ่ไปเล็ก</b>: เดือน → วันที่ → วัน</p>
-          <div class="note">วันพุธ ที่ 15 สิงหาคม = <b lang="zh">八月十五号星期三</b></div>` },
+          <div class="note">วันจันทร์ ที่ 1 มกราคม = <b lang="zh">${Z('一月一号星期一', 'yī yuè yí hào xīng qī yī')}</b><br>วันพุธ ที่ 15 สิงหาคม = <b lang="zh">${Z('八月十五号星期三', 'bā yuè shí wǔ hào xīng qī sān')}</b></div>` },
 
       { type: 'slide', title: 'ถาม–ตอบ 💬', lang: 'zh', say: '今天是星期几？今天是星期天。你几点上学？我九点上学。',
         html: `<p lang="zh"><b>A:</b> ${Z('今天是星期几', 'jīntiān shì xīngqī jǐ')}？<br><small>วันนี้วันอะไร</small></p>
@@ -45,6 +50,18 @@
           <p lang="zh"><b>B:</b> ${Z('我三点放学', 'wǒ sān diǎn fàngxué')}。<small>เลิกเรียนบ่าย 3 โมง</small></p>
           <div class="note"><b lang="zh">几</b> (jǐ) = กี่ / อะไร ใช้ตั้งคำถาม<br>⚠️ ในชีทครูพิมพ์พินอิน 我三点放学 ว่า jiǔ diǎn ซึ่งพิมพ์ผิด 三 อ่านว่า <b>sān</b></div>` },
 
+      { type: 'slide', title: 'ถาม–ตอบ: วัน วันที่ เดือน 💬', lang: 'zh', say: '今天是星期几？今天是星期天。今天是星期三，明天是星期几？明天是星期四。今天是几号？今天是六号。今天是几月几号？今天是五月八号。',
+        html: `<p lang="zh"><b>A:</b> ${Z('今天是星期几', 'jīn tiān shì xīng qī jǐ')}？<small>วันนี้เป็นวันอะไร</small></p>
+          <p lang="zh"><b>B:</b> ${Z('今天是星期天', 'jīn tiān shì xīng qī tiān')}。<small>วันนี้เป็นวันอาทิตย์</small></p>
+          <p lang="zh"><b>A:</b> ${Z('今天是星期三，明天是星期几', 'jīn tiān shì xīng qī sān, míng tiān shì xīng qī jǐ')}？<small>วันนี้เป็นวันพุธ แล้วพรุ่งนี้เป็นวันอะไร</small></p>
+          <p lang="zh"><b>B:</b> ${Z('明天是星期四', 'míng tiān shì xīng qī sì')}。<small>พรุ่งนี้เป็นวันพฤหัสบดี</small></p>
+          <p lang="zh"><b>A:</b> ${Z('今天是几号', 'jīn tiān shì jǐ hào')}？<small>วันนี้เป็นวันที่เท่าไหร่</small></p>
+          <p lang="zh"><b>B:</b> ${Z('今天是六号', 'jīn tiān shì liù hào')}。<small>วันนี้เป็นวันที่ 6</small></p>
+          <p lang="zh"><b>A:</b> ${Z('今天是几月几号', 'jīn tiān shì jǐ yuè jǐ hào')}？<small>วันนี้เป็นวันที่เท่าไหร่ เดือนอะไร</small></p>
+          <p lang="zh"><b>B:</b> ${Z('今天是五月八号', 'jīn tiān shì wǔ yuè bā hào')}。<small>วันนี้เป็นวันที่ 8 เดือนพฤษภาคม</small></p>` },
+
+      { prompt: '<span lang="zh">今天是几号？</span> ถามว่าอะไร?', say: '今天是几号？', lang: 'zh', choices: ['วันนี้วันที่เท่าไหร่', 'วันนี้วันอะไร', 'วันนี้เดือนอะไร', 'พรุ่งนี้วันอะไร'], answer: 0, hint: '号 = วันที่ · 几 = เท่าไหร่' },
+
       { type: 'slide', title: 'ชีทของครู: วันที่และบทสนทนา 📄', html: `<img class="sheetimg" src="levels/img/zh-sheet-dates.png" alt="ชีทการบอกวันที่และบทสนทนา">` },
     ],
 
@@ -53,6 +70,7 @@
       { type: 'match', prompt: 'จับคู่วัน', pairs: [['<span lang="zh">星期一</span>', 'วันจันทร์'], ['<span lang="zh">星期五</span>', 'วันศุกร์'], ['<span lang="zh">星期六</span>', 'วันเสาร์'], ['<span lang="zh">星期天</span>', 'วันอาทิตย์']] },
       { prompt: 'เดือนพฤษภาคม ภาษาจีนคือ?', choices: ['<span lang="zh">五月</span>', '<span lang="zh">四月</span>', '<span lang="zh">六月</span>', '<span lang="zh">五号</span>'], answer: 0 },
       { prompt: '<span lang="zh">今天是星期三，明天是星期几？</span><br><small>วันนี้วันพุธ พรุ่งนี้วันอะไร</small>', say: '今天是星期三，明天是星期几？', lang: 'zh', choices: ['<span lang="zh">星期四</span>', '<span lang="zh">星期二</span>', '<span lang="zh">星期三</span>', '<span lang="zh">星期五</span>'], answer: 0 },
+      { prompt: '<span lang="zh">今天是几月几号？</span> ถามว่าอะไร?', say: '今天是几月几号？', lang: 'zh', choices: ['วันนี้เดือนอะไร วันที่เท่าไหร่', 'วันนี้วันอะไร', 'พรุ่งนี้วันอะไร', 'เข้าเรียนกี่โมง'], answer: 0, hint: '几月 = เดือนอะไร · 几号 = วันที่เท่าไหร่' },
       { type: 'match', prompt: 'จับคู่คำศัพท์', pairs: [['<span lang="zh">锅</span>', 'หม้อ'], ['<span lang="zh">困</span>', 'ง่วง'], ['<span lang="zh">花</span>', 'ดอกไม้'], ['<span lang="zh">生日</span>', 'วันเกิด']] },
       { prompt: '<span lang="zh">放学</span> แปลว่าอะไร?', say: '放学', lang: 'zh', choices: ['เลิกเรียน', 'เข้าเรียน', 'วันเกิด', 'สัปดาห์'], answer: 0 },
     ],
