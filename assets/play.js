@@ -33,10 +33,13 @@
   /* ---------- วอร์มอัป: ข้อที่เคยผิด + ทบทวนด่านเก่า ---------- */
   function warm() {
     const s = Q.load();
-    let refs = s.wrong.filter((w) => w.lv !== lv.id && Q.getQ(w)).slice(0, 3);
+    // วอร์มอัปดึงเฉพาะด่านในเกาะ (วิชา) เดียวกัน: เปิดวิทย์แล้วต้องไม่เจอข้อคณิต
+    const isl = ((Q.course && Q.course.islands) || []).find((x) => (x.levels || []).includes(lv.id));
+    const sameSubject = (id) => !isl || isl.levels.includes(id);
+    let refs = s.wrong.filter((w) => w.lv !== lv.id && sameSubject(w.lv) && Q.getQ(w)).slice(0, 3);
     if (refs.length < 3) {
       const pool = [];
-      Object.keys(s.levels).filter((id) => id !== lv.id && s.levels[id].done && Q.levels[id])
+      Object.keys(s.levels).filter((id) => id !== lv.id && sameSubject(id) && s.levels[id].done && Q.levels[id])
         .forEach((id) => (Q.levels[id].boss || []).forEach((q, i) => pool.push({ lv: id, ph: 'boss', i })));
       pool.sort(() => Math.random() - 0.5);
       refs = refs.concat(pool.slice(0, 3 - refs.length));
