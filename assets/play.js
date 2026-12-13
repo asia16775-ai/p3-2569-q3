@@ -1,7 +1,7 @@
-/* หน้าเล่นด่าน (play.html): วอร์มอัป → เรียนรู้ → ฝึกฝน → บอส → รางวัล */
+/* หน้าเล่นด่าน (play.html): เรียนรู้ → ฝึกฝน → บอส → รางวัล */
 (function () {
   const Q = window.Quest, el = Q.el;
-  const PHASES = [['warm', '🔥', 'วอร์มอัป'], ['teach', '📖', 'เรียนรู้'], ['practice', '⚔️', 'ฝึกฝน'], ['boss', '👾', 'บอส']];
+  const PHASES = [['teach', '📖', 'เรียนรู้'], ['practice', '⚔️', 'ฝึกฝน'], ['boss', '👾', 'บอส']];
   let lv, isl, stage, run;
 
   const setPhase = (ph) => {
@@ -26,35 +26,11 @@
       ${lv.goal ? `<div class="goal">🎯 <b>ภารกิจ:</b> ${lv.goal}</div>` : ''}
       <button class="btn big start">เริ่มผจญภัย ➜</button>
       <div class="jump">${st.done ? '<button data-to="practice">ข้ามไปฝึกฝน</button><button data-to="boss">สู้บอสเลย</button>' : ''}</div></div>`;
-    stage.querySelector('.start').onclick = () => { Q.sfx('tap'); warm(); };
+    stage.querySelector('.start').onclick = () => { Q.sfx('tap'); teach(); };
     stage.querySelectorAll('.jump button').forEach((b) => (b.onclick = () => (b.dataset.to === 'boss' ? boss() : practice())));
   }
 
-  /* ---------- วอร์มอัป: ข้อที่เคยผิด + ทบทวนด่านเก่า ---------- */
-  function warm() {
-    const s = Q.load();
-    // วอร์มอัปดึงเฉพาะด่านในเกาะ (วิชา) เดียวกัน: เปิดวิทย์แล้วต้องไม่เจอข้อคณิต
-    const isl = ((Q.course && Q.course.islands) || []).find((x) => (x.levels || []).includes(lv.id));
-    const sameSubject = (id) => !isl || isl.levels.includes(id);
-    let refs = s.wrong.filter((w) => w.lv !== lv.id && sameSubject(w.lv) && Q.getQ(w)).slice(0, 3);
-    if (refs.length < 3) {
-      const pool = [];
-      Object.keys(s.levels).filter((id) => id !== lv.id && sameSubject(id) && s.levels[id].done && Q.levels[id])
-        .forEach((id) => (Q.levels[id].boss || []).forEach((q, i) => pool.push({ lv: id, ph: 'boss', i })));
-      pool.sort(() => Math.random() - 0.5);
-      refs = refs.concat(pool.slice(0, 3 - refs.length));
-    }
-    if (!refs.length) return teach();
-    setPhase('warm');
-    let k = 0;
-    const next = () => {
-      if (k >= refs.length) return teach();
-      const r = refs[k++], wasWrong = Q.load().wrong.some((w) => w.lv === r.lv && w.ph === r.ph && w.i === r.i);
-      stage.innerHTML = `${buddySays(wasWrong ? '🔁 ข้อนี้เคยพลาด ลองแก้มือกัน!' : `ทบทวนเรื่องเก่าก่อนนะ (${k}/${refs.length})`)}<div class="qbox"></div>`;
-      Q.ask(stage.querySelector('.qbox'), Q.getQ(r), (first) => { if (first) Q.dropWrong(r); next(); });
-    };
-    next();
-  }
+  /* วอร์มอัป (ทวนข้อเก่า) ถูกถอดออกตามที่พี่สั่ง 13 ธ.ค. 2569: เริ่มด่านแล้วเข้าช่วงเรียนรู้เลย */
 
   /* ---------- เรียนรู้: สไลด์ + คำถามแทรก ---------- */
   function teach() {
