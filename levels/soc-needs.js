@@ -1,5 +1,6 @@
-/* ที่มา: 16122569/IMG_20261213_0001.jpg + IMG_20261213_0002.jpg — ชีท "Social Studies 3" (ไม่มีเฉลยครู)
-   ด่านนี้ = ข้อ 1, 2, 3, 5 (ปรนัย) + Answer the questions ข้อ 1–3 (เขียนตอบ: drink / eat / live)
+/* ที่มา: 16122569/IMG_20261213_0001.jpg + 0002.jpg และ 215716_0 + 215717_0 — ชีท "Social Studies 3" (ไม่มีเฉลยครู)
+          + 215718_0.jpg (ชีทเพิ่ม: Sort your answer in the box ข้อ 1–3)
+   ด่านนี้ = ข้อ 1, 2, 3, 5 (ปรนัย) + Answer the questions ข้อ 1–3 (เขียนตอบ: drink / eat / live) + Sort your answer in the box ข้อ 1–3 (ป้าย D1–D3)
    บอส = ข้อสอบจริง โจทย์ตรงกระดาษ · ตัวเลือกกระดาษใช้เลข 1–4 ตัวเกมแสดงเป็น a–d ตามลำดับเดิม
    คำตอบเฉลยคิดเอง (ชีทไม่มีเฉลย): ข้อ 1=1, 2=4, 3=Shelter, 5=4, เขียน: water / food / shelter(house)
    เนื้อหาสอนที่เพิ่มจากความรู้ทั่วไปเพื่อให้ตอบข้อสอบได้: การ์ด Clothing/Medicine, Goods vs Services */
@@ -8,7 +9,7 @@
   Quest.addLevel({
     id: 'soc-needs',
     title: 'Needs, Goods & Services',
-    subtitle: 'ปัจจัยพื้นฐาน สินค้าและบริการ — Social Studies ข้อ 1, 2, 3, 5 และเขียนตอบ 1–3',
+    subtitle: 'ปัจจัยพื้นฐาน สินค้าและบริการ — Social Studies ข้อ 1, 2, 3, 5 เขียนตอบ 1–3 และ Sort the box',
     goal: 'บอกได้ว่าอะไรคือ basic needs (food, clothing, medicine, shelter) แต่ละอย่างช่วยเรายังไง และรู้ว่า goods and services ช่วยตอบสนองความต้องการของคน',
     monster: { name: 'Mr. Wanty', color: '#4FA3E0' },
     sticker: { emoji: '🏠', name: 'Needs Hero' },
@@ -54,7 +55,7 @@
           <tr><td>What do we <u>drink</u> when we feel thirsty?</td><td><b>water</b> 💧</td></tr>
           <tr><td>What do we <u>eat</u> to stay healthy?</td><td><b>food</b> 🍚</td></tr>
           <tr><td>Where do we <u>live</u> with our family to stay safe?</td><td><b>shelter / house</b> 🏠</td></tr></table>
-          <div class="note">ดูคำที่ขีดเส้นใต้ (drink / eat / live) ก่อน แล้วตอบด้วยคำเดียวก็พอ</div>` },
+          <div class="note">ดูคำที่ขีดเส้นใต้ (drink / eat / live) ก่อน แล้วตอบด้วยคำเดียวก็พอ<br>🧩 ข้อ <b>Sort your answer in the box</b>: เลือกคำจากกล่อง food · water · shelter · services · ปลอดภัยจากแดด ฝน ลม → <b>shelter</b> · ร่างกายแข็งแรง → <b>food</b></div>` },
     ],
 
     practice: [
@@ -76,6 +77,9 @@
       { no: 'B1', type: 'fill', prompt: '<small>Answer the questions</small><br>What do we <u>drink</u> when we feel thirsty?', answer: W(['water', 'plain water', 'clean water', 'fresh water', 'drinking water', 'a glass of water']), hint: 'ของเหลวที่เราดื่มตอนกระหาย', explain: '<b>water</b> น้ำ' },
       { no: 'B2', type: 'fill', prompt: '<small>Answer the questions</small><br>What do we <u>eat</u> to stay healthy?', answer: ['food', 'foods', 'healthy food', 'good food', 'fruit', 'fruits', 'vegetables', 'vegetable', 'fruit and vegetables', 'fruits and vegetables', 'vegetables and fruits', 'vegetables and fruit', 'healthy foods', 'nutritious food', 'rice', 'meat', 'fish'], hint: 'basic need ที่ให้พลังงาน', explain: '<b>food</b> อาหาร (อาหารที่มีประโยชน์ เช่น ผักผลไม้ ก็ได้)' },
       { no: 'B3', type: 'fill', prompt: '<small>Answer the questions</small><br>Where do we <u>live</u> with our family to stay safe?', answer: ['shelter', 'house', 'home', 'a house', 'a home', 'our house', 'our home', 'the house', 'at home', 'in a house', 'in a home', 'in our house', 'in our home', 'in the house', 'in a shelter', 'in shelter', 'apartment', 'a condo', 'condo'], hint: 'basic need ที่เป็นที่อยู่', explain: '<b>shelter / house</b> ที่อยู่อาศัย' },
+      { no: 'D1', type: 'fill', prompt: '<small>Sort your answer in the box.</small><br><b>food &nbsp;·&nbsp; water &nbsp;·&nbsp; shelter &nbsp;·&nbsp; services</b><br>We live in this place to keep us safe from the sun, rain, and wind.', answer: ['shelter', 'a shelter', 'the shelter'], hint: 'ที่อยู่ที่กันแดด ฝน ลม', explain: '<b>shelter</b> ที่อยู่อาศัย' },
+      { no: 'D2', type: 'fill', prompt: '<small>Sort your answer in the box.</small><br><b>food &nbsp;·&nbsp; water &nbsp;·&nbsp; shelter &nbsp;·&nbsp; services</b><br>We drink when we feel thirsty.', answer: ['water'], hint: 'ของเหลวที่เราดื่ม', explain: '<b>water</b> น้ำ' },
+      { no: 'D3', type: 'fill', prompt: '<small>Sort your answer in the box.</small><br><b>food &nbsp;·&nbsp; water &nbsp;·&nbsp; shelter &nbsp;·&nbsp; services</b><br>We eat this to keep our bodies strong and healthy.', answer: ['food'], hint: 'กินเพื่อให้ร่างกายแข็งแรง', explain: '<b>food</b> อาหาร (ส่วน services ในกล่องเป็นตัวหลอก ไม่ได้ใช้)' },
     ],
   });
 })();
