@@ -13,5 +13,7 @@ Quest.setCourse({
       levels: ['zh-days'] },
     { id: 'english', name: 'English Island', nameTh: 'เกาะภาษาอังกฤษ: อาการป่วย เทศกาล การอ่าน', icon: '🔤', color: '#8C7BF0', x: 430, y: 470, r: 100,
       levels: ['eng-sick', 'eng-body', 'eng-festivals', 'eng-reading'] },
+    { id: 'social', name: 'Social Island', nameTh: 'เกาะสังคม: เงิน ผู้ผลิต และความต้องการ', icon: '🏛️', color: '#4FA3E0', x: 130, y: 470, r: 88,
+      levels: ['soc-needs', 'soc-producers', 'soc-money'] },
   ],
 });
